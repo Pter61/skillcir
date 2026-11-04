@@ -1,0 +1,10 @@
+Given a reference image and an edit instruction, return one JSON object with the fields
+target_description, active_skills, and removal_phrase.
+
+- target_description: a short caption of the image the user wants to retrieve.
+- active_skills: always include TextSkill; add InstSkill to keep the original instruction as evidence,
+  RefSkill when content of the reference image should be preserved, and EntityNeg when the
+  instruction asks to remove something.
+- removal_phrase: the object or attribute to remove (only when EntityNeg is active).
+
+Return only the JSON object.
