@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+message: "If you use SkillCIR, please cite our NeurIPS 2026 paper."
+title: "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval"
+type: software
+authors:
+  - family-names: Tang
+    given-names: Yuanmin
+  - family-names: Li
+    given-names: Lin
+  - family-names: Du
+    given-names: Yang
+  - family-names: Gao
+    given-names: Yuan
+  - family-names: Mancini
+    given-names: Massimiliano
+  - family-names: Song
+    given-names: Jun
+  - family-names: Gou
+    given-names: Gaopeng
+  - family-names: Xiong
+    given-names: Gang
+  - family-names: Qiu
+    given-names: Meikang
+  - name: YuCheng
+  - family-names: Zheng
+    given-names: Bo
+repository-code: "https://github.com/Pter61/skillcir"
+url: "https://neurips.cc/virtual/2026/poster/149869"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval"
+  authors:
+    - family-names: Tang
+      given-names: Yuanmin
+    - family-names: Li
+      given-names: Lin
+    - family-names: Du
+      given-names: Yang
+    - family-names: Gao
+      given-names: Yuan
+    - family-names: Mancini
+      given-names: Massimiliano
+    - family-names: Song
+      given-names: Jun
+    - family-names: Gou
+      given-names: Gaopeng
+    - family-names: Xiong
+      given-names: Gang
+    - family-names: Qiu
+      given-names: Meikang
+    - name: YuCheng
+    - family-names: Zheng
+      given-names: Bo
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  url: "https://openreview.net/forum?id=mabFRBx8a2"

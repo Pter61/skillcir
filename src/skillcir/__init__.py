@@ -1,5 +1,7 @@
 """SkillCIR: typed retrieval skills combined by signed score composition."""
 
+__version__ = "0.1.0"
+
 from .core import Gallery, QueryFeatures, RankedItem, RetrievalResult, retrieve
 from .metrics import (
     average_precision_at_k,

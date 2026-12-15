@@ -1,8 +1,10 @@
 # [NeurIPS 2026] SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval
 
 [![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-Accepted-7c3aed)](https://neurips.cc/virtual/2026/poster/149869)
+[![OpenReview](https://img.shields.io/badge/OpenReview-mabFRBx8a2-8c1b13)](https://openreview.net/forum?id=mabFRBx8a2)
 [![NeurIPS Poster](https://img.shields.io/badge/NeurIPS%202026-Official%20Page-2563eb)](https://neurips.cc/virtual/2026/poster/149869)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/skillcir)](https://pypi.org/project/skillcir/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/Pter61/skillcir/blob/main/LICENSE)
 
 **Yuanmin Tang**<sup>1</sup>, **Lin Li**<sup>2</sup>, **Yang Du**<sup>2</sup>, **Yuan Gao**<sup>2</sup>, **Massimiliano Mancini**<sup>3</sup>, **Jun Song**<sup>2</sup>, **Gaopeng Gou**<sup>1</sup>, **Gang Xiong**<sup>1</sup>, **Meikang Qiu**<sup>4</sup>, **YuCheng**<sup>2</sup>, **Bo Zheng**<sup>2</sup>
 
@@ -20,11 +22,19 @@ Training-free composed image retrieval (CIR) methods use a frozen MLLM to reason
 
 ## Installation
 
+From PyPI:
+
+```bash
+pip install skillcir            # core (NumPy only)
+pip install 'skillcir[images]'  # optional: OpenCLIP image/text encoding
+```
+
+Or from source:
+
 ```bash
 git clone https://github.com/Pter61/skillcir.git
 cd skillcir
-pip install -e .            # core (NumPy only)
-pip install -e '.[images]'  # optional: OpenCLIP image/text encoding
+pip install -e .
 ```
 
 Python 3.9+ is required.
@@ -83,7 +93,8 @@ PYTHONPATH=src python -m unittest discover -s tests -v
   title     = {{SkillCIR}: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval},
   author    = {Tang, Yuanmin and Li, Lin and Du, Yang and Gao, Yuan and Mancini, Massimiliano and Song, Jun and Gou, Gaopeng and Xiong, Gang and Qiu, Meikang and {YuCheng} and Zheng, Bo},
   booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
-  year      = {2026}
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=mabFRBx8a2}
 }
 ```
 
