@@ -1,12 +1,22 @@
-# SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval
+# [NeurIPS 2026] SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval
 
-Official code for **SkillCIR** (NeurIPS 2026).
+[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS%202026-Accepted-7c3aed)](https://neurips.cc/virtual/2026/poster/149869)
+[![NeurIPS Poster](https://img.shields.io/badge/NeurIPS%202026-Official%20Page-2563eb)](https://neurips.cc/virtual/2026/poster/149869)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Training-free composed image retrieval (CIR) methods use a frozen MLLM to reason about the user's edit, but then compress every inferred constraint into a single retrieval signal. SkillCIR executes the inferred intent instead: each constraint activates a typed retrieval skill that scores gallery candidates along one evidence channel, and the per-skill scores are composed with explicit signs at ranking time.
+**Yuanmin Tang**<sup>1</sup>, **Lin Li**<sup>2</sup>, **Yang Du**<sup>2</sup>, **Yuan Gao**<sup>2</sup>, **Massimiliano Mancini**<sup>3</sup>, **Jun Song**<sup>2</sup>, **Gaopeng Gou**<sup>1</sup>, **Gang Xiong**<sup>1</sup>, **Meikang Qiu**<sup>4</sup>, **YuCheng**<sup>2</sup>, **Bo Zheng**<sup>2</sup>
+
+<sup>1</sup>Institute of Information Engineering, Chinese Academy of Sciences &nbsp;·&nbsp; <sup>2</sup>Alibaba Group &nbsp;·&nbsp; <sup>3</sup>University of Trento &nbsp;·&nbsp; <sup>4</sup>Augusta University
+
+> **Official implementation** of **"SkillCIR: Intent-Guided Skill Composition for Training-Free Composed Image Retrieval"**, accepted at the **40th Conference on Neural Information Processing Systems (NeurIPS 2026)**.
+
+Training-free composed image retrieval (CIR) methods use a frozen MLLM to reason about the user's edit, but then compress every inferred constraint into a single retrieval signal. **SkillCIR** tackles this *intent execution gap* instead: each inferred constraint activates a typed retrieval skill that scores gallery candidates along one evidence channel, and the per-skill scores are composed in score space with explicit signs and local verification at ranking time.
 
 ## News
 
+- **2026-12** — Presented **SkillCIR** at **NeurIPS 2026** in Sydney ([Official NeurIPS 2026 Page](https://neurips.cc/virtual/2026/poster/149869)).
 - **2026-11** — We release a basic version of the SkillCIR code. More components will be added in future updates.
+- **2026-09** — **SkillCIR** is accepted to **NeurIPS 2026**!
 
 ## Installation
 
